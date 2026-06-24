@@ -1,3 +1,3 @@
 # OrchardCoreContrib.Branding
 
-![Orchard Core Contrib](images/OCC.png)
+![Orchard Core Contrib](images/OCC.jpg)
